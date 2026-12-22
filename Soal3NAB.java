@@ -4,7 +4,7 @@ import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;
 
 // Mendefinisikan kelas utama sesuai nama file untuk Soal 3
-public class Soal3 {
+public class Soal3NAB {
     // Menyimpan tarif untuk satu jam pertama parkir motor agar mudah diubah jika tarif berubah
     private static final int TARIF_JAM_PERTAMA = 3000;
     // Menyimpan tarif tambahan untuk setiap jam setelah jam pertama

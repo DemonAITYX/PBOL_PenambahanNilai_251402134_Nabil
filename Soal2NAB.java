@@ -2,7 +2,7 @@
 import java.util.Arrays;
 
 // Mendefinisikan kelas utama sesuai nama file untuk Soal 2
-public class Soal2 {
+public class Soal2NAB {
     // Menyimpan batas minimal kelulusan sebagai konstanta agar standar evaluasi jelas dan mudah diubah
     private static final double BATAS_LULUS = 70.0;
 

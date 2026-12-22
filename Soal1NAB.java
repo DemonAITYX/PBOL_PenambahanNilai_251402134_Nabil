@@ -6,7 +6,7 @@ import java.text.DecimalFormatSymbols;
 import java.util.Scanner;
 
 // Mendefinisikan kelas utama sesuai nama file yang diminta pada ketentuan praktikum
-public class Soal1 {
+public class Soal1NAB {
     // Menyimpan harga satuan kopi sebagai konstanta agar nilai tidak berubah dan mudah dirawat
     private static final int HARGA_KOPI = 5000;
     // Menyimpan harga satuan teh sebagai konstanta agar perhitungan konsisten di seluruh program
